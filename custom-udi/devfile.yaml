@@ -1,7 +1,7 @@
 schemaVersion: 2.2.2
 metadata:
   name: custom-base-udi
-  displayName: "Custom Base UDI(Dev Spaces 3.28)"
+  displayName: "Custom Base UDI(Dev Spaces 3.31)"
   description: "Container com tools baseado na UDI com az/kubectl/helm/oc/cekit/kind/podman..."
   version: 2.1.4
   tags: ["openshift", "kubernetes", "helm", "podman", "azure", "kubedock"]
