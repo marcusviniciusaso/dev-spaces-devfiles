@@ -1,3 +1,3 @@
 # dev-spaces-devfiles
 
-Devfile project
+Devfile sample project
